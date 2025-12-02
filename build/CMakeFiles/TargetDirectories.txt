@@ -1,0 +1,4 @@
+/home/nikita/Документы/server_kurs_unittest/build/CMakeFiles/server.dir
+/home/nikita/Документы/server_kurs_unittest/build/CMakeFiles/server_tests.dir
+/home/nikita/Документы/server_kurs_unittest/build/CMakeFiles/edit_cache.dir
+/home/nikita/Документы/server_kurs_unittest/build/CMakeFiles/rebuild_cache.dir

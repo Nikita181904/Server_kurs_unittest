@@ -1,0 +1,9 @@
+2025-12-01 20:43:44 [INFO] Log file created/opened: test_comm_sendrecv.log
+2025-12-01 20:43:44 [INFO] Network manager initialized on port 33448
+2025-12-01 20:43:44 [INFO] Client connected from: 127.0.0.1
+2025-12-01 20:49:30 [INFO] Log file created/opened: test_comm_sendrecv.log
+2025-12-01 20:49:30 [ERROR] Failed to bind socket to port 33448: Address already in use
+2025-12-01 20:49:30 [ERROR] Failed to accept client connection: Invalid argument
+2025-12-01 20:58:06 [INFO] Log file created/opened: test_comm_sendrecv.log
+2025-12-01 20:58:06 [INFO] Network manager initialized on port 49160
+2025-12-01 20:58:07 [INFO] Client connected from: 127.0.0.1
